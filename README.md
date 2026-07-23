@@ -2,7 +2,7 @@
 <br>
 <br>
 
-## 게임 시작 화면 (코드 실행)
+## 게임 시작 (코드 실행)
 <br>
 <img width="683" height="541" alt="스크린샷 2026-07-23 181734" src="https://github.com/user-attachments/assets/605c41a6-2b02-4a89-9539-073609b92cf6" />
 <br>

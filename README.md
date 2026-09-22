@@ -1,4 +1,4 @@
-본 게임은 Python GUI를 활용하여 개발되었습니다
+본 게임은 Python GUI를 사용하여 개발되었습니다
 <br>
 <br>
 
